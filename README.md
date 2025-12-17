@@ -44,7 +44,5 @@ Program çalıştırıldığında aşağıdaki dosyalar oluşturulur:
 - `output.txt` → HTML içeriği
 - `linkler.txt` → Sitede bulunan linkler
 
-> Bu dosyalar `.gitignore` ile GitHub’a dahil edilmemiştir.
-
 ---
 
